@@ -17,6 +17,10 @@ And power use. Here's a couple places I think can be improved with the current h
 		* This one I can trivially do for 1.0, still making note of it because... how many times am I waking it up per second? Is it actually better or is the startup process taking more power than if it just stayed "awake"?
 			* Answer: Going to sleep and wake takes the better part of a second. Not doing that right now. Maybe doable depending on the update frequency.
 
+![image2](uploads/9f2d7ff5ddfeaac74e17abfb8852f9e6/image2.jpeg)
+![image4](uploads/aa0da0ab231100556d62fd03baaac797/image4.jpeg)
+![image3](uploads/96c49fe4eff1929fa3b2cffdfaae3574/image3.jpeg)
+
 0.0.2
 -----
 Focused on smoothing the data. Did this by increasing the sample rate to poll footspeed and force regularly, but only chunk them in averages and publish a power calculation every ~1 second. Force is still spikey, but I don't think it's wrong. 
