@@ -1,0 +1,1 @@
+![schematic](uploads/0de4faba9afce0957da0a3aebcabce67/schematic.jpg)
