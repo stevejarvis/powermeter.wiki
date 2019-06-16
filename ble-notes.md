@@ -4,7 +4,7 @@ Created Saturday 29 December 2018
 
 Protocol for characteristics specified at the bluetooth.com site.
 
-Attached here, too: ./org.bluetooth.characteristic.cycling_power_measurement.xml 
+Attached here, too: [org.bluetooth.characteristic.cycling_power_measurement.xml](uploads/9c364330ea5ec8a9bae8da0c881ad12e/org.bluetooth.characteristic.cycling_power_measurement.xml) 
 
 
 Overall power profile (also receiver/agent): [CPP_v1.1.pdf](uploads/aa7f75d07810625f13199b7354b832e4/CPP_v1.1.pdf) 
