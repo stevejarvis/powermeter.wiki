@@ -8,7 +8,7 @@
 ## Diagram
 ![schematic](uploads/0de4faba9afce0957da0a3aebcabce67/schematic.jpg)
 
-
+![schematic](uploads/df50fe7fd8c5bed9cea6be0c520dd67d/schematic.png)
 
 ## Steps
 1.  Glue the strain gauges to the crank arm. Two on each top and bottom. (Probably sand the paint off those sections)
