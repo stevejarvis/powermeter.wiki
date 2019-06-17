@@ -10,6 +10,9 @@
 
 ![schematic](uploads/df50fe7fd8c5bed9cea6be0c520dd67d/schematic.png)
 
+### Source
+[Untitled_Diagram_1_.drawio](uploads/f0918d3b5d46db75b578dfb48aa5a2c3/Untitled_Diagram_1_.drawio)
+
 ## Steps
 1.  Glue the strain gauges to the crank arm. Two on each top and bottom. (Probably sand the paint off those sections)
 2.  Connect as in the schematic above. Rest of the fucking owl.
