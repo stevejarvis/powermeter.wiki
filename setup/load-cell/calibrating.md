@@ -70,9 +70,11 @@ void loop() {
 }
 ````
 
-I hung nothing on the pedal (except the light rope used to hang other weights) and tared to get a tare offset of 275010. So hanging weights, it was already zero'd.
+## Scale Multiplier 
 
-Hanging 5kg we got about 114600. And at 15kg it read around 343300. Note these both varied by hundreds, but those seemed to be roughly the median, watching numbers tick by.
+I hung nothing on the pedal (except the light rope used to hang other weights) and tared to get a tare offset of 275010. Then started hanging weights, it was already zero'd.
+
+Don't worry about the multiplier or anything, just hang a known weight and record what the scale says. For example... Hanging 5kg we got about 114600. And at 15kg it read around 343300. Note these both varied by hundreds one second to the next, but those seemed to be roughly the median, watching numbers tick by.
 
 For watts we actually need newtons, which are kg/m/s^2. With gravity, that's 9.8 newtons per kg.
 
@@ -93,3 +95,16 @@ So y = mx + b.
 So we'll go with a load multiplier of 0.0004278. The HX711 library divides by this multiplier, not multiplies, so we need to put it under 1.
 
 1 / 0.0004278 = 2337.541
+
+## Scale Tare
+Just tare the load cell and mark what offset it gets.
+
+## Gyro Tare
+Same idea, run the programmed calibration and see what offset it comes up with.
+
+## Results
+
+| Bike | Scale Mult | Scale Offset | Gyro Offset |
+| ------ | ------ | ------ | ------ |
+| Trek 1000 | 2337.541 | 243647 | -39 |
+| Merckx | 2650.411 | ?? | ??
