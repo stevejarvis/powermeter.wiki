@@ -80,17 +80,18 @@ For watts we actually need newtons, which are kg/m/s^2. With gravity, that's 9.8
 
 So y = mx + b. 
 
-5kg (49 N)
-5 * 9.8 = m * 114600 + 0
-49 = m * 114600
-49/114600 = m
-0.00042757417 = m
 
-15kg
-15 * 9.8 = m * 343300 + 0
-147 = m * 343300
-147 / 343300 = m
-0.00042819691 = m
+5kg (49 N) \
+5 * 9.8 = m * 114600 + 0 \
+49 = m * 114600 \
+49/114600 = m \
+0.00042757417 = m \
+
+15kg 
+15 * 9.8 = m * 343300 + 0 \
+147 = m * 343300 \
+147 / 343300 = m \
+0.00042819691 = m \
 
 So we'll go with a load multiplier of 0.0004278. The HX711 library divides by this multiplier, not multiplies, so we need to put it under 1.
 
