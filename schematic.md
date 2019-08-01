@@ -10,6 +10,8 @@
 
 ![schematic_1_](uploads/d0460a17d0d62aa1d2837b98d9dd6c64/schematic_1_.png)
 
+Note: Colors are E+=red, E-=black/yellow, A+=white, A-=green/blue
+
 ### Source
 [Untitled_Diagram_3_.drawio](uploads/f3abdd3e8ec388e5edaa93dbbffc2b17/Untitled_Diagram_3_.drawio)
 
