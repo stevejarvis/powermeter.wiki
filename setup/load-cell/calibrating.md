@@ -108,4 +108,5 @@ Same idea, run the programmed calibration and see what offset it comes up with.
 | Bike | Scale Mult | Scale Offset | Gyro Offset |
 | ------ | ------ | ------ | ------ |
 | Trek 1000 | 2337.541 | 243647 | -39 |
-| Merckx | 2650.411 | 599855 | 29
+| Merckx | 2650.411 | 599855 | 29 |
+| Orbea | -2491.63452396 | -7000 | -50 |
