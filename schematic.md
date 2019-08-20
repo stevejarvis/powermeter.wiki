@@ -6,14 +6,15 @@
 5.  [MPU6050 Gyroscope](https://www.dfrobot.com/product-880.html)
 
 ## Diagram
-![schematic](uploads/0de4faba9afce0957da0a3aebcabce67/schematic.jpg)
-
-![schematic_1_](uploads/d0460a17d0d62aa1d2837b98d9dd6c64/schematic_1_.png)
+![Untitled_Diagram_3_](uploads/f676af62af3c36fd82f5915027a5c505/Untitled_Diagram_3_.png)
 
 Note: Colors are E+=red, E-=black/yellow, A+=white, A-=green/blue
 
 ### Source
-[Untitled_Diagram_3_.drawio](uploads/f3abdd3e8ec388e5edaa93dbbffc2b17/Untitled_Diagram_3_.drawio)
+[Untitled_Diagram_3__2_.drawio](uploads/81db0437f23af3779b9a568feecf8b26/Untitled_Diagram_3__2_.drawio)
+
+## Feather Schematic
+[Feather nrf52](https://cdn-learn.adafruit.com/assets/assets/000/046/210/original/Feather_NRF52_Pinout_v1.2.pdf?1504807075)
 
 ## Steps
 1.  Glue the strain gauges to the crank arm. Two on each top and bottom. (Probably sand the paint off those sections)
