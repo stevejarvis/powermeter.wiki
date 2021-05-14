@@ -18,4 +18,4 @@ Note: Colors are E+=red, E-=black/yellow, A+=white, A-=green/blue
 
 ## Steps
 1.  Glue the strain gauges to the crank arm. Two on each top and bottom. (Probably sand the paint off those sections)
-2.  Connect as in the schematic above. Rest of the fucking owl.
+2.  Connect as in the schematic above. Rest of the owl.
